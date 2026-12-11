@@ -1,0 +1,16 @@
+# Python / virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local secrets
+.streamlit/secrets.toml
+
+# Submission and archives
+submission/
+*.zip
+*.mp4
+
+# OS files
+.DS_Store
+Thumbs.db
