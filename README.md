@@ -3,6 +3,10 @@
 A personal portfolio built with Streamlit for the AIE1101 final project, with
 an English / Chinese switch and a competition project section.
 
+## Live demo
+
+https://michael-portfolio-ldfrj98fpmjvg7citrneut.streamlit.app/
+
 ## Run it
 
 ```bash
